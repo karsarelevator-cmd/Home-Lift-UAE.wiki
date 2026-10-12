@@ -2,6 +2,7 @@ A [home lift](https://karsarelevators.com/blog/home-lift-is-best-for-your-villa-
 ## Benefits of Installing a Home Lift
 **Improved Accessibility:** Makes moving between floors easier for elderly family members and people with mobility difficulties.
 **Everyday Convenience:** Helps with carrying groceries, luggage, and other household items.
+
 **Modern Design:** Available in different sizes, finishes, and styles to complement your villa's interior.
 Long-Term Practicality: Supports comfortable living as family requirements change over time.
 ## How to Choose the Right Home Lift
